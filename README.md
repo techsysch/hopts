@@ -8,7 +8,7 @@ A lightweight remote session client for Windows, macOS, Debian/Ubuntu and Androi
 
 ## Download
 
-Get the latest version from the [Releases](../../releases/latest) page:
+**[Download HopTS on techsys.ch](https://www.techsys.ch/hopts/#download)**
 
 | System | File |
 | --- | --- |

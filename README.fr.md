@@ -8,7 +8,7 @@ Client de sessions distantes léger pour Windows, macOS, Debian/Ubuntu et Androi
 
 ## Télécharger
 
-La dernière version est sur la page [Releases](../../releases/latest) :
+**[Télécharger HopTS sur techsys.ch](https://www.techsys.ch/fr/hopts/#download)**
 
 | Système | Fichier |
 | --- | --- |
