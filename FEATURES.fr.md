@@ -36,7 +36,7 @@
 - Chaque document `.ots` est chiffré en entier, structure comprise, avec **XChaCha20-Poly1305**. Sa clé vient de votre mot de passe maître par **Argon2id** (256 Mio, 3 passes)
 - Le document n'utilise que de la cryptographie symétrique avec des clés de 256 bits, que les ordinateurs quantiques ne devraient pas pouvoir casser
 - SSH propose en premier l'échange de clés hybride post-quantique `mlkem768x25519-sha256`, et RDP `X25519MLKEM768` en TLS
-- Les mots de passe ne sont jamais envoyés à l'interface, et sont effacés de la mémoire après usage
+- Les mots de passe sont masqués, et n'arrivent dans l'interface que si vous cliquez sur l'œil pour en afficher un ; ils sont effacés de la mémoire après usage
 - Verrouillage à la main (`Ctrl+L`), après une inactivité et à la sortie de veille ; les sessions d'un document verrouillé sont masquées
 - L'utilisateur et le mot de passe peuvent être copiés ; le presse-papiers est vidé après un délai
 - Versions précédentes datées de chaque document, corbeille pour les objets supprimés, et aucun écrasement d'un document modifié sur un autre ordinateur

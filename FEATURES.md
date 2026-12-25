@@ -36,7 +36,7 @@
 - Each `.ots` document is encrypted as a whole, structure included, with **XChaCha20-Poly1305**. Its key comes from your master password through **Argon2id** (256 MiB, 3 passes)
 - The document only uses symmetric cryptography with 256-bit keys, which quantum computers are not expected to break
 - SSH offers the hybrid post-quantum key exchange `mlkem768x25519-sha256` first, and RDP `X25519MLKEM768` in TLS
-- Passwords are never sent to the user interface, and are wiped from memory after use
+- Passwords are masked, and only reach the user interface when you click the eye button to show one; they are wiped from memory after use
 - Lock by hand (`Ctrl+L`), after inactivity and when the computer wakes from sleep; the sessions of a locked document are hidden
 - Usernames and passwords can be copied; the clipboard is cleared after a delay
 - Dated previous versions of each document, a trash for deleted objects, and no overwriting of a document changed on another computer
