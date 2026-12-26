@@ -14,7 +14,7 @@
 
 ## Every day
 
-- Connection tree with folders and search, sessions in tabs that can be moved
+- Connection tree with folders and search, reordered by dragging, sessions in tabs that can be moved
 - Two-way clipboard: terminal, RDP (text, images and files), VNC (text)
 - Terminal font, size, theme, scrollback, find, copy on select, colors per connection (red for production, for example)
 - Input broadcast to all connected sessions

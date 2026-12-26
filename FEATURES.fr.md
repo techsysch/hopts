@@ -14,7 +14,7 @@
 
 ## Au quotidien
 
-- Arbre de connexions avec dossiers et recherche, sessions en onglets déplaçables
+- Arbre de connexions avec dossiers et recherche, réordonné par glisser-déposer, sessions en onglets déplaçables
 - Presse-papiers dans les deux sens : terminal, RDP (texte, images et fichiers), VNC (texte)
 - Terminal : police, taille, thème, historique, recherche, copie à la sélection, couleurs par connexion (rouge pour la production, par exemple)
 - Diffusion de la saisie à toutes les sessions connectées
