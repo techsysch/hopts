@@ -8,7 +8,7 @@ The full license texts are in the app (Help > About).
 ## Most common licenses (Rust)
 
 - MIT OR Apache-2.0: 379
-- MIT: 170
+- MIT: 169
 - Apache-2.0 OR MIT: 106
 - MIT/Apache-2.0: 21
 - Zlib OR Apache-2.0 OR MIT: 20
@@ -33,7 +33,7 @@ The full license texts are in the app (Help > About).
 | @xterm/addon-webgl | 0.19.0 | MIT |
 | @xterm/xterm | 6.0.0 | MIT |
 
-## Core and application (Rust, 801 crates)
+## Core and application (Rust, 800 crates)
 
 | Crate | Version | License |
 | --- | --- | --- |
@@ -507,7 +507,6 @@ The full license texts are in the app (Help > About).
 | proc-macro2 | 1.0.107 | MIT OR Apache-2.0 |
 | pxfm | 0.2.2 | BSD-3-Clause OR Apache-2.0 |
 | quick-error | 2.0.1 | MIT/Apache-2.0 |
-| quick-xml | 0.37.5 | MIT |
 | quick-xml | 0.41.0 | MIT |
 | quick-xml | 0.42.0 | MIT |
 | quinn | 0.11.12 | MIT OR Apache-2.0 |
